@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "novelName": "平凡的世界续篇",
+  "projectPath": "./chinese-novelist/20260612-平凡的世界续篇",
+  "totalChapters": 20,
+  "minWordsPerChapter": 3000,
+  "createdAt": "2026-06-12T10:00:00Z",
+  "updatedAt": "2026-06-12T10:00:00Z",
+  "status": "completed",
+  "writingMode": "serial",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "矿难之后",
+      "filePath": "第01章-矿难之后.md",
+      "status": "completed",
+      "wordCount": 3336,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 2,
+      "title": "承诺",
+      "filePath": "第02章-承诺.md",
+      "status": "completed",
+      "wordCount": 3076,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 3,
+      "title": "来信",
+      "filePath": "第03章-来信.md",
+      "status": "completed",
+      "wordCount": 3087,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 4,
+      "title": "学习之路",
+      "filePath": "第04章-学习之路.md",
+      "status": "completed",
+      "wordCount": 3001,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 5,
+      "title": "暗生情愫",
+      "filePath": "第05章-暗生情愫.md",
+      "status": "completed",
+      "wordCount": 3139,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 6,
+      "title": "秘密",
+      "filePath": "第06章-秘密.md",
+      "status": "completed",
+      "wordCount": 3050,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 7,
+      "title": "真相",
+      "filePath": "第07章-真相.md",
+      "status": "completed",
+      "wordCount": 3064,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 8,
+      "title": "抉择",
+      "filePath": "第08章-抉择.md",
+      "status": "completed",
+      "wordCount": 3194,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 9,
+      "title": "考试",
+      "filePath": "第09章-考试.md",
+      "status": "completed",
+      "wordCount": 3512,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 10,
+      "title": "录取",
+      "filePath": "第10章-录取.md",
+      "status": "completed",
+      "wordCount": 3048,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 11,
+      "title": "离别",
+      "filePath": "第11章-离别.md",
+      "status": "completed",
+      "wordCount": 3035,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 12,
+      "title": "新生活",
+      "filePath": "第12章-新生活.md",
+      "status": "completed",
+      "wordCount": 3083,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 13,
+      "title": "思念",
+      "filePath": "第13章-思念.md",
+      "status": "completed",
+      "wordCount": 3014,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 14,
+      "title": "回家",
+      "filePath": "第14章-回家.md",
+      "status": "completed",
+      "wordCount": 3178,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 15,
+      "title": "治疗",
+      "filePath": "第15章-治疗.md",
+      "status": "completed",
+      "wordCount": 3001,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 16,
+      "title": "康复",
+      "filePath": "第16章-康复.md",
+      "status": "completed",
+      "wordCount": 3277,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 17,
+      "title": "三年之约",
+      "filePath": "第17章-三年之约.md",
+      "status": "completed",
+      "wordCount": 3023,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 18,
+      "title": "重逢",
+      "filePath": "第18章-重逢.md",
+      "status": "completed",
+      "wordCount": 3020,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 19,
+      "title": "考验",
+      "filePath": "第19章-考验.md",
+      "status": "completed",
+      "wordCount": 3197,
+      "wordCountPass": true,
+      "retryCount": 0
+    },
+    {
+      "chapterNumber": 20,
+      "title": "圆满",
+      "filePath": "第20章-圆满.md",
+      "status": "completed",
+      "wordCount": 3086,
+      "wordCountPass": true,
+      "retryCount": 0
+    }
+  ]
+}
